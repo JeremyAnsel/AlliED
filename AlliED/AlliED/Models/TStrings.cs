@@ -40,6 +40,11 @@ internal class TStrings
             return string.Empty;
         }
 
+        if (index >= _list.Count)
+        {
+            return string.Empty;
+        }
+
         return _list[index];
     }
 

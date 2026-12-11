@@ -2157,7 +2157,7 @@ internal class GlobalVariables
     public S0x0054AEAC s_V0x0054AEAC = new();
 
     // V0x0054B67C
-    public S0x00533EA8[] s_V0x0054B67C = ArrayHelpers.CreateArray<S0x00533EA8>(2000);
+    public S0x00533EA8[] s_V0x0054B67C = ArrayHelpers.CreateArray<S0x00533EA8>(16384);
 
     // V0x0056A2AC
     public S0x0056A2AC s_V0x0056A2AC = new();
